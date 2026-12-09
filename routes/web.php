@@ -11,9 +11,13 @@ use App\Http\Controllers\MateriController;
 use App\Http\Controllers\LaporanController;
 use App\Http\Controllers\PenggunaController;
 
-// Halaman utama
+// Halaman utama SIPENA
 Route::get('/', function () {
-    return view('welcome');
+    if (auth()->check()) {
+        return redirect()->route('dashboard');
+    }
+
+    return redirect()->route('login');
 });
 
 // Semua halaman yang membutuhkan login

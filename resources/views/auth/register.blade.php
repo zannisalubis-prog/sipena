@@ -12,19 +12,21 @@
 
         .register-wrapper {
             min-height: 100vh;
+            width: 100%;
             display: flex;
             align-items: center;
             justify-content: center;
-            padding: 35px 20px;
+            padding: 30px;
         }
 
         .register-card {
             width: 100%;
-            max-width: 1050px;
+            max-width: 1200px;
+            min-height: 680px;
             display: grid;
-            grid-template-columns: 1fr 1fr;
+            grid-template-columns: 1fr 1.15fr;
             background: white;
-            border-radius: 28px;
+            border-radius: 30px;
             overflow: hidden;
             box-shadow: 0 20px 60px rgba(126, 34, 102, 0.15);
         }
@@ -32,7 +34,7 @@
         .register-left {
             background: linear-gradient(145deg, #853d9a, #d94691);
             color: white;
-            padding: 55px 45px;
+            padding: 60px 45px;
             display: flex;
             flex-direction: column;
             justify-content: center;
@@ -54,24 +56,28 @@
         }
 
         .register-left h1 {
-            font-size: 34px;
+            font-size: 36px;
             font-weight: 800;
-            margin-bottom: 12px;
+            margin-bottom: 15px;
         }
 
         .register-left p {
-            font-size: 15px;
-            line-height: 1.8;
+            font-size: 16px;
+            line-height: 1.9;
             color: #fce7f3;
+            max-width: 390px;
         }
 
         .register-right {
-            padding: 45px 50px;
+            padding: 55px 75px;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
         }
 
         .brand {
             color: #853d9a;
-            font-size: 29px;
+            font-size: 32px;
             font-weight: 900;
             margin-bottom: 5px;
         }
@@ -82,23 +88,36 @@
             margin-bottom: 25px;
         }
 
+        .form-title {
+            font-size: 27px;
+            font-weight: 800;
+            color: #713b7d;
+            margin-bottom: 5px;
+        }
+
+        .form-description {
+            font-size: 14px;
+            color: #999;
+            margin-bottom: 15px;
+        }
+
         .field {
-            margin-top: 16px;
+            margin-top: 17px;
         }
 
         .field label {
             display: block;
-            font-size: 13px;
+            font-size: 14px;
             font-weight: 700;
             color: #713b7d;
-            margin-bottom: 7px;
+            margin-bottom: 8px;
         }
 
         .field input {
             width: 100%;
-            padding: 12px 15px;
+            padding: 14px 17px;
             border: 1px solid #ead5ed;
-            border-radius: 12px;
+            border-radius: 13px;
             background: #fdfaff;
             outline: none;
             font-size: 14px;
@@ -113,18 +132,18 @@
         .error-message {
             color: #dc2626;
             font-size: 12px;
-            margin-top: 5px;
+            margin-top: 6px;
         }
 
         .register-button {
             width: 100%;
-            padding: 14px;
-            margin-top: 25px;
+            padding: 15px;
+            margin-top: 28px;
             border: none;
-            border-radius: 12px;
+            border-radius: 13px;
             background: linear-gradient(90deg, #853d9a, #d94691);
             color: white;
-            font-size: 15px;
+            font-size: 16px;
             font-weight: 700;
             cursor: pointer;
             transition: 0.3s;
@@ -140,7 +159,7 @@
             text-align: center;
             margin-top: 20px;
             color: #853d9a;
-            font-size: 13px;
+            font-size: 14px;
             text-decoration: none;
         }
 
@@ -156,7 +175,25 @@
             margin-top: 25px;
         }
 
-        @media (max-width: 768px) {
+        @media (max-width: 900px) {
+            .register-card {
+                grid-template-columns: 1fr 1.1fr;
+            }
+
+            .register-right {
+                padding: 40px 30px;
+            }
+
+            .register-left {
+                padding: 35px 25px;
+            }
+        }
+
+        @media (max-width: 700px) {
+            .register-wrapper {
+                padding: 15px;
+            }
+
             .register-card {
                 grid-template-columns: 1fr;
             }
@@ -175,6 +212,10 @@
 
             .register-left h1 {
                 font-size: 26px;
+            }
+
+            .register-left p {
+                font-size: 14px;
             }
 
             .register-right {
@@ -210,11 +251,9 @@
                     Sistem Informasi Pengelolaan Materi Pembelajaran
                 </div>
 
-                <h2 style="font-size: 23px; font-weight: 800; color: #713b7d;">
-                    Buat Akun Baru
-                </h2>
+                <h2 class="form-title">Buat Akun Baru</h2>
 
-                <p style="font-size: 13px; color: #999; margin-top: 5px;">
+                <p class="form-description">
                     Lengkapi formulir berikut untuk mendaftar.
                 </p>
 
